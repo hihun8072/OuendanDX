@@ -2,7 +2,7 @@
 
 **한국어** | [English](#english)
 
-*오쓰! 싸워라! 응원단 (Osu! Tatakae! Ouendan)* (1편, `AOSJ`)의 전체 싱글플레이 콘텐츠를 *불타라! 열혈 리듬혼 오쓰! 싸워라! 응원단 2 (Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2)* (2편, `AO2J`) 엔진으로 이식하는 순수 Python ROM 빌더입니다.
+*아자! 싸워라! 응원단 (Osu! Tatakae! Ouendan)* (1편, `AOSJ`)의 전체 싱글플레이 콘텐츠를 *불타라! 열혈 리듬혼 아자! 싸워라! 응원단 2 (Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2)* (2편, `AO2J`) 엔진으로 이식하는 순수 Python ROM 빌더입니다.
 
 > **참고:** 이 저장소에는 원본 게임 ROM이나 저작권이 있는 에셋이 포함되어 있지 않습니다. 사용자가 합법적으로 직접 덤프한 원본 NDS ROM 2종을 입력해 패치 ROM을 생성합니다.
 
