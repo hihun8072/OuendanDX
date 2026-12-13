@@ -91,7 +91,7 @@ python tools/build_port.py --o1 "Osu! Tatakae! Ouendan (K).nds" --o2 "Moero! Nek
 ## 크레딧 및 면책 조항
 
 - **원작:** *Osu! Tatakae! Ouendan* & *Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2* © iNiS / Nintendo.
-- **1편 한국어 패치 원작자:** `TODO: 한국어 패치 제작자/팀 이름 및 출처 확인 후 기입`
+- **1편 한국어 패치 원작자:** https://nostalgic-shelter.tistory.com/7
 - **면책 조항:** 본 프로젝트는 비상업적 팬 제작 도구이며 iNiS 또는 Nintendo와 무관합니다. 본 저장소는 어떠한 게임 ROM이나 저작권 파일도 배포하지 않으며, 사용자가 합법적으로 소유·덤프한 ROM 파일로만 사용해야 합니다.
 - **라이선스:** 이 저장소의 빌더 소스 코드는 [MIT License](LICENSE)로 배포됩니다.
 
@@ -173,6 +173,6 @@ python tools/build_port.py --o1 "Osu! Tatakae! Ouendan (K).nds" --o2 "Moero! Nek
 ## Credits & Disclaimer
 
 - **Original Games:** *Osu! Tatakae! Ouendan* & *Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2* © iNiS / Nintendo.
-- **Ouendan 1 Korean Translation Patch:** 'https://nostalgic-shelter.tistory.com/7'
+- **Ouendan 1 Korean Translation Patch:** https://nostalgic-shelter.tistory.com/7
 - **Disclaimer:** This is an unofficial, non-commercial fan tool not affiliated with iNiS or Nintendo. It does not include or distribute any ROMs or copyrighted assets. Use only with your own legally dumped ROMs.
 - **License:** Builder source code is licensed under the [MIT License](LICENSE).
