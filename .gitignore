@@ -1,0 +1,34 @@
+# NDS ROMs, binary patches, saves, and emulator states
+*.nds
+*.xdelta
+*.xdelta3
+*.vcdiff
+*.sav
+*.dsv
+*.srm
+*.state*
+
+# Native libraries / emulator cores (e.g., melondsds_libretro.dylib)
+*.dylib
+*.so
+*.dll
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# macOS and editors
+.DS_Store
+._*
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local test dumps / temporary directories
+tmp/
+out/
+shots/
