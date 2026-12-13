@@ -49,7 +49,7 @@
 | --- | --- | --- |
 | `--o1` | 응원단 1편 ROM 경로 (`AOSJ`, JP 또는 KR 패치판) | `Osu! Tatakae! Ouendan (J).nds` |
 | `--o2` | 응원단 2편 ROM 경로 (`AO2J`, JP) | `Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds` |
-| `--output` | 생성할 출력 `.nds` ROM 경로 (상위 폴더 자동 생성) | `Ouendan1_in_Ouendan2.nds` |
+| `--output` | 생성할 출력 `.nds` ROM 경로 (상위 폴더 자동 생성) | `OuendanDX (J).nds` |
 
 ### macOS / Linux
 
@@ -58,23 +58,23 @@
 python3 tools/build_port.py \
   --o1 "Osu! Tatakae! Ouendan (J).nds" \
   --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" \
-  --output "out/Ouendan1_in_Ouendan2.nds"
+  --output "out/OuendanDX (J).nds"
 
 # 한국어 패치판 빌드 (KR 에셋 자동 감지)
 python3 tools/build_port.py \
   --o1 "Osu! Tatakae! Ouendan (K).nds" \
   --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" \
-  --output "out/Ouendan1_KR_in_Ouendan2.nds"
+  --output "out/OuendanDX (K).nds"
 ```
 
 ### Windows (PowerShell / CMD)
 
 ```powershell
 # 일본어판 빌드 (py -3 또는 python 사용)
-py -3 tools/build_port.py --o1 "Osu! Tatakae! Ouendan (J).nds" --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" --output "out/Ouendan1_in_Ouendan2.nds"
+py -3 tools/build_port.py --o1 "Osu! Tatakae! Ouendan (J).nds" --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" --output "out/OuendanDX (J).nds"
 
 # 한국어 패치판 빌드 (KR 에셋 자동 감지)
-python tools/build_port.py --o1 "Osu! Tatakae! Ouendan (K).nds" --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" --output "out/Ouendan1_KR_in_Ouendan2.nds"
+python tools/build_port.py --o1 "Osu! Tatakae! Ouendan (K).nds" --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" --output "out/OuendanDX (K).nds"
 ```
 
 ---
@@ -144,23 +144,23 @@ The builder strictly verifies NDS GameCodes (`AOSJ` for `--o1`, `AO2J` for `--o2
 python3 tools/build_port.py \
   --o1 "Osu! Tatakae! Ouendan (J).nds" \
   --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" \
-  --output "out/Ouendan1_in_Ouendan2.nds"
+  --output "out/OuendanDX (J).nds"
 
 # Korean-patched build (auto-detected from --o1)
 python3 tools/build_port.py \
   --o1 "Osu! Tatakae! Ouendan (K).nds" \
   --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" \
-  --output "out/Ouendan1_KR_in_Ouendan2.nds"
+  --output "out/OuendanDX (K).nds"
 ```
 
 ### Windows
 
 ```powershell
 # Japanese build (using py -3 or python)
-py -3 tools/build_port.py --o1 "Osu! Tatakae! Ouendan (J).nds" --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" --output "out/Ouendan1_in_Ouendan2.nds"
+py -3 tools/build_port.py --o1 "Osu! Tatakae! Ouendan (J).nds" --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" --output "out/OuendanDX (J).nds"
 
 # Korean-patched build (auto-detected from --o1)
-python tools/build_port.py --o1 "Osu! Tatakae! Ouendan (K).nds" --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" --output "out/Ouendan1_KR_in_Ouendan2.nds"
+python tools/build_port.py --o1 "Osu! Tatakae! Ouendan (K).nds" --o2 "Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (J).nds" --output "out/OuendanDX (K).nds"
 ```
 
 ## Known Limitations
